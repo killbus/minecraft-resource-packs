@@ -1,0 +1,90 @@
+{
+  "width": 30,
+  "keys": [
+    [
+      { "regular": { "codes": [256], "display_name": { "text": "Esc" } }, "width": 3.0 },
+      { "regular": { "codes": [290], "display_name": { "text": "F1" } }, "width": 2.25 },
+      { "regular": { "codes": [291], "display_name": { "text": "F2" } }, "width": 2.25 },
+      { "regular": { "codes": [292], "display_name": { "text": "F3" } }, "width": 2.25 },
+      { "regular": { "codes": [293], "display_name": { "text": "F4" } }, "width": 2.25 },
+      { "regular": { "codes": [294], "display_name": { "text": "F5" } }, "width": 2.25 },
+      { "regular": { "codes": [295], "display_name": { "text": "F6" } }, "width": 2.25 },
+      { "regular": { "codes": [296], "display_name": { "text": "F7" } }, "width": 2.25 },
+      { "regular": { "codes": [297], "display_name": { "text": "F8" } }, "width": 2.25 },
+      { "regular": { "codes": [298], "display_name": { "text": "F9" } }, "width": 2.25 },
+      { "regular": { "codes": [299], "display_name": { "text": "F10" } }, "width": 2.25 },
+      { "regular": { "codes": [300], "display_name": { "text": "F11" } }, "width": 2.25 },
+      { "regular": { "codes": [301], "display_name": { "text": "F12" } }, "width": 2.25 }
+    ],
+    [
+      { "regular": { "chars": "`", "display_name": { "text": "`" } }, "shifted": { "chars": "~", "display_name": { "text": "~" } }, "width": 2.0 },
+      { "regular": { "chars": "1", "display_name": { "text": "1" } }, "shifted": { "chars": "!", "display_name": { "text": "!" } }, "width": 2.0 },
+      { "regular": { "chars": "2", "display_name": { "text": "2" } }, "shifted": { "chars": "@", "display_name": { "text": "@" } }, "width": 2.0 },
+      { "regular": { "chars": "3", "display_name": { "text": "3" } }, "shifted": { "chars": "#", "display_name": { "text": "#" } }, "width": 2.0 },
+      { "regular": { "chars": "4", "display_name": { "text": "4" } }, "shifted": { "chars": "$", "display_name": { "text": "$" } }, "width": 2.0 },
+      { "regular": { "chars": "5", "display_name": { "text": "5" } }, "shifted": { "chars": "%", "display_name": { "text": "%" } }, "width": 2.0 },
+      { "regular": { "chars": "6", "display_name": { "text": "6" } }, "shifted": { "chars": "^", "display_name": { "text": "^" } }, "width": 2.0 },
+      { "regular": { "chars": "7", "display_name": { "text": "7" } }, "shifted": { "chars": "&", "display_name": { "text": "&" } }, "width": 2.0 },
+      { "regular": { "chars": "8", "display_name": { "text": "8" } }, "shifted": { "chars": "*", "display_name": { "text": "*" } }, "width": 2.0 },
+      { "regular": { "chars": "9", "display_name": { "text": "9" } }, "shifted": { "chars": "(", "display_name": { "text": "(" } }, "width": 2.0 },
+      { "regular": { "chars": "0", "display_name": { "text": "0" } }, "shifted": { "chars": ")", "display_name": { "text": ")" } }, "width": 2.0 },
+      { "regular": { "chars": "-", "display_name": { "text": "-" } }, "shifted": { "chars": "_", "display_name": { "text": "_" } }, "width": 2.0 },
+      { "regular": { "chars": "=", "display_name": { "text": "=" } }, "shifted": { "chars": "+", "display_name": { "text": "+" } }, "width": 2.0 },
+      { "regular": { "action": "backspace" }, "shortcut": "controlify:gui_abstract_action_1", "width": 4.0 }
+    ],
+    [
+      { "regular": { "action": "tab" }, "width": 3.0 },
+      { "regular": { "chars": "q" }, "width": 2.0 },
+      { "regular": { "chars": "w" }, "width": 2.0 },
+      { "regular": { "chars": "e" }, "width": 2.0 },
+      { "regular": { "chars": "r" }, "width": 2.0 },
+      { "regular": { "chars": "t" }, "width": 2.0 },
+      { "regular": { "chars": "y" }, "width": 2.0 },
+      { "regular": { "chars": "u" }, "width": 2.0 },
+      { "regular": { "chars": "i" }, "width": 2.0 },
+      { "regular": { "chars": "o" }, "width": 2.0 },
+      { "regular": { "chars": "p" }, "width": 2.0 },
+      { "regular": { "chars": "[", "display_name": { "text": "[" } }, "shifted": { "chars": "{", "display_name": { "text": "{" } }, "width": 2.0 },
+      { "regular": { "chars": "]", "display_name": { "text": "]" } }, "shifted": { "chars": "}", "display_name": { "text": "}" } }, "width": 2.0 },
+      { "regular": { "chars": "\\", "display_name": { "text": "\\" } }, "shifted": { "chars": "|", "display_name": { "text": "|" } }, "width": 3.0 }
+    ],
+    [
+      { "regular": { "action": "shift_lock" }, "width": 3.5 },
+      { "regular": { "chars": "a" }, "width": 2.0 },
+      { "regular": { "chars": "s" }, "width": 2.0 },
+      { "regular": { "chars": "d" }, "width": 2.0 },
+      { "regular": { "chars": "f" }, "width": 2.0 },
+      { "regular": { "chars": "g" }, "width": 2.0 },
+      { "regular": { "chars": "h" }, "width": 2.0 },
+      { "regular": { "chars": "j" }, "width": 2.0 },
+      { "regular": { "chars": "k" }, "width": 2.0 },
+      { "regular": { "chars": "l" }, "width": 2.0 },
+      { "regular": { "chars": ";", "display_name": { "text": ";" } }, "shifted": { "chars": ":", "display_name": { "text": ":" } }, "width": 2.0 },
+      { "regular": { "chars": "'", "display_name": { "text": "'" } }, "shifted": { "chars": "\"", "display_name": { "text": "\"" } }, "width": 2.0 },
+      { "regular": { "action": "enter" }, "shortcut": "controlify:pause", "width": 4.5 }
+    ],
+    [
+      { "regular": { "action": "shift" }, "shortcut": "controlify:gui_abstract_action_3", "width": 4.5 },
+      { "regular": { "chars": "z" }, "width": 2.0 },
+      { "regular": { "chars": "x" }, "width": 2.0 },
+      { "regular": { "chars": "c" }, "width": 2.0 },
+      { "regular": { "chars": "v" }, "width": 2.0 },
+      { "regular": { "chars": "b" }, "width": 2.0 },
+      { "regular": { "chars": "n" }, "width": 2.0 },
+      { "regular": { "chars": "m" }, "width": 2.0 },
+      { "regular": { "chars": ",", "display_name": { "text": "," } }, "shifted": { "chars": "<", "display_name": { "text": "<" } }, "width": 2.0 },
+      { "regular": { "chars": ".", "display_name": { "text": "." } }, "shifted": { "chars": ">", "display_name": { "text": ">" } }, "width": 2.0 },
+      { "regular": { "chars": "/", "display_name": { "text": "/" } }, "shifted": { "chars": "?", "display_name": { "text": "?" } }, "width": 2.0 },
+      { "regular": { "layout": "controlify:simple", "display_name": { "text": "Back" } }, "width": 5.5 }
+    ],
+    [
+      { "regular": { "codes": [341], "display_name": { "text": "Ctrl" } }, "width": 3.0 },
+      { "regular": { "codes": [342], "display_name": { "text": "Alt" } }, "width": 3.0 },
+      { "regular": { "chars": " ", "display_name": { "text": "Space" } }, "shortcut": "controlify:gui_abstract_action_2", "width": 14.0 },
+      { "regular": { "action": "left_arrow" }, "width": 2.5 },
+      { "regular": { "action": "up_arrow" }, "width": 2.5 },
+      { "regular": { "action": "down_arrow" }, "width": 2.5 },
+      { "regular": { "action": "right_arrow" }, "width": 2.5 }
+    ]
+  ]
+}
